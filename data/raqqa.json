@@ -1,0 +1,9 @@
+{"routes":{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"route-raqqa-1bcc5ba8-8847-4af9-a8ce-c7ddb8076052","nameAr":"دوار حزيمة _ الساعة","colorIndex":0,"nameEn":"Doar hazema - alsaa","priceNew":3000,"priceOld":null},"geometry":{"type":"LineString","coordinates":[[39.001282,35.967243],[39.024751,35.969327],[39.012499,35.956221],[39.019427,35.956844],[39.026693,35.954073],[39.0283,35.949096],[39.027654,35.942296],[39.024744,35.943397],[39.023626,35.942831],[39.012447,35.945377],[39.012937,35.946734]]}},
+{"type":"Feature","properties":{"id":"route-raqqa-431188af-6f91-4663-8905-d0671fd154ab","nameAr":"شارع القطار _ الساعة","colorIndex":1,"nameEn":"Qetar street _ alsaa","priceNew":3000,"priceOld":null},"geometry":{"type":"LineString","coordinates":[[39.001371,35.964319],[39.010216,35.964621],[39.010223,35.965262],[39.017596,35.965471],[39.017643,35.963234],[39.018214,35.962432],[39.016898,35.961159],[39.012334,35.961983],[39.010416,35.962298],[39.011614,35.959005],[39.012112,35.955955],[39.012304,35.953126],[39.012413,35.950806],[39.012481,35.948021],[39.012658,35.946595]]}}
+]},
+"stops":{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"stop-raqqa-1c8e7c56-8e03-4892-b6bc-3f28820992b9","nameAr":"الساعة","routeIds":["route-raqqa-431188af-6f91-4663-8905-d0671fd154ab"]},"geometry":{"type":"Point","coordinates":[39.012648,35.94668]}},
+{"type":"Feature","properties":{"id":"stop-raqqa-5426f128-d478-41a0-85d0-e5b7876846b0","nameAr":"شارع القطار","routeIds":["route-raqqa-431188af-6f91-4663-8905-d0671fd154ab"]},"geometry":{"type":"Point","coordinates":[39.001474,35.964323]}},
+{"type":"Feature","properties":{"id":"stop-raqqa-654db70e-af77-4b15-a081-962a7d17070e","nameAr":"الساعة","routeIds":["route-raqqa-1bcc5ba8-8847-4af9-a8ce-c7ddb8076052"]},"geometry":{"type":"Point","coordinates":[39.012828,35.946434]}}
+]}}
